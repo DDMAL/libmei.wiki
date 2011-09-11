@@ -4,7 +4,7 @@ So, here are a few methods that I can think of that we might want to implement.
 
 ### Beam:
 
-```getMembers()```
+    getMembers()
     returns a vector MeiElement*
 
 ### Tie:
