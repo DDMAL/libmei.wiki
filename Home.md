@@ -1,1 +1,1 @@
-Welcome to the libmei wiki!
+[[Musical Methods]]
