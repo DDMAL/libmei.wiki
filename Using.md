@@ -1,6 +1,6 @@
 The following annotated code provides some examples of how to use libmei.
 
-`
+```
 #include <mei/xmlimport.h>
 #include <mei/meidocument.h>
 #include <iostream>
@@ -35,5 +35,6 @@ int main(int argc, char **argv) {
     }
     
     return 0;
-}`
+}
+```
 
