@@ -6,4 +6,17 @@ On a Mac, open the attached libmei.xcodeproj file in XCode 4+. You will notice t
 
 ## Linux
 
-Linux users should be able to compile with CMake.
+Dependencies:
+
+* libuuid
+* libxml
+
+Linux users can compile with CMake:
+
+    $ mkdir build; cd build
+    $ cmake ..
+    $ make
+
+You can run tests by calling the ```test``` target:
+
+    $ make test
