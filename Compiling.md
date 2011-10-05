@@ -6,3 +6,4 @@ On a Mac, open the attached libmei.xcodeproj file in XCode 4+. You will notice t
 
 ## Linux
 
+Linux users should be able to compile with CMake.
