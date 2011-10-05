@@ -42,6 +42,12 @@ int main(int argc, char **argv) {
 
 # Creating an MEI Structure and exporting to XML
 
+In this example, pay special attention to how the values of tags are set. Libmei provides a different method of dealing with text nodes than libxml2 by using values & tails, rather than simple text child nodes. The general pattern is:
+
+`<tagname attr="value">Tag value text <childnode>child value</childnode> childnode tail text</tagname>`
+
+That is, any text that appears after a child node is stored in the "tail" of that child node. This is shown in the paragraph/date section of the example below.
+
 ```c++
 #include <mei/xmlexport.h>
 #include <mei/meidocument.h>
