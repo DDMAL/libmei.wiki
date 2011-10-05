@@ -1,5 +1,7 @@
 The following annotated code provides some examples of how to use libmei.
 
+# Reading a file in
+
 ```c++
 #include <mei/xmlimport.h>
 #include <mei/meidocument.h>
@@ -37,4 +39,35 @@ int main(int argc, char **argv) {
     return 0;
 }
 ```
+
+# Creating an MEI Structure and exporting to XML
+
+```c++
+
+
+```
+
+The XML output should look something like this: 
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="m-1eaa95fa-2b63-414c-afbd-68ea6fdfe0af" meiversion="2011-05">
+  <meiHead xml:id="m-8c80ecae-33f1-4a97-8446-93e61bd5939c">
+    <fileDesc xml:id="m-acfd82ad-2c18-436a-a2a2-8d1ab932f826">
+      <titleStmt xml:id="m-560a11e1-b9a1-488a-af09-d1775c88083e">
+        <title xml:id="m-92bd7e3d-e8d3-4cf4-991e-8edc745c79e3"/>
+      </titleStmt>
+    </fileDesc>
+    <encodingDesc xml:id="m-adc1ab89-bdc1-488e-b531-e7a362329d9a">
+      <projectDesc xml:id="m-411d96bd-3ed5-461d-bc15-25c00080830e">
+        <p xml:id="m-2f993687-5d3a-4b64-b23d-5012113fe8ac">Transcoded from a MusicXML version 1.0 file on
+<date xml:id="m-10769b62-059f-4eb6-ba12-ab94b6549e30">2010-04-28</date>using an XSLT stylesheet (2mei v.
+2.2.3).</p>
+      </projectDesc>
+    </encodingDesc>
+  </meiHead>
+</mei>
+```
+
+
 
