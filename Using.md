@@ -58,6 +58,7 @@ using mei::XmlExport;
 int main(int argc, char **argv) {
     MeiDocument *d = new MeiDocument();
     
+    /* create the MEI Elements. IDs will automatically be assigned */
     MeiElement *mei = new MeiElement("mei");
     MeiElement *meiHead = new MeiElement("meiHead");
     mei->addChild(meiHead);
@@ -73,6 +74,7 @@ int main(int argc, char **argv) {
     encodingDesc->addChild(projectDesc);
     MeiElement *p1 = new MeiElement("p");
     projectDesc->addChild(p1);
+
     p1->setValue("Transcoded from a MusicXML version 1.0 file on\n");
     MeiElement *date = new MeiElement("date");
     date->setValue("2010-04-28");
