@@ -1,6 +1,6 @@
 The following annotated code provides some examples of how to use libmei.
 
-```
+```c++
 #include <mei/xmlimport.h>
 #include <mei/meidocument.h>
 #include <iostream>
