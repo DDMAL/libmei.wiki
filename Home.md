@@ -18,13 +18,16 @@ The first release focuses primarily on the core MEI functionality. There is anot
 <a name="wiki-compiling"></a>
 [[Compiling]]
 -------------
-
-
+libmei has been tested to compile on Mac OS X 10.6+ and Ubuntu Linux 10.04+. Windows testing is needed!
 
 <a name="wiki-using"></a>
 [[Using]]
 -------------
+Describe how to use the library.
 
 <a name="wiki-advanced"></a>
-Advanced Usage
+[[Advanced Usage]]
 -------------
+Generating library from ODD file
+Generating customizations
+Etc.
