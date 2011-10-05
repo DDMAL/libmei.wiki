@@ -43,7 +43,51 @@ int main(int argc, char **argv) {
 # Creating an MEI Structure and exporting to XML
 
 ```c++
+#include <mei/xmlexport.h>
+#include <mei/meidocument.h>
+#include <mei/meielement.h>
+#include <string>
+#include <vector>
 
+using std::string;
+using std::vector;
+using mei::MeiDocument;
+using mei::MeiElement;
+using mei::XmlExport;
+
+int main(int argc, char **argv) {
+    MeiDocument *d = new MeiDocument();
+    
+    MeiElement *mei = new MeiElement("mei");
+    MeiElement *meiHead = new MeiElement("meiHead");
+    mei->addChild(meiHead);
+    
+    MeiElement *fileDesc = new MeiElement("fileDesc");
+    MeiElement *titleStmt = new MeiElement("titleStmt");
+    fileDesc->addChild(titleStmt);
+    MeiElement *title = new MeiElement("title");
+    titleStmt->addChild(title);
+    
+    MeiElement *encodingDesc = new MeiElement("encodingDesc");
+    MeiElement *projectDesc = new MeiElement("projectDesc");
+    encodingDesc->addChild(projectDesc);
+    MeiElement *p1 = new MeiElement("p");
+    projectDesc->addChild(p1);
+    p1->setValue("Transcoded from a MusicXML version 1.0 file on\n");
+    MeiElement *date = new MeiElement("date");
+    date->setValue("2010-04-28");
+    date->setTail(" using an XSLT stylesheet (2mei v.\n2.2.3).");
+    p1->addChild(date);
+    
+    meiHead->addChild(fileDesc);
+    meiHead->addChild(encodingDesc);
+    
+    d->setRootElement(mei);
+    
+    XmlExport::meiDocumentToFile(d, argv[1]);
+    
+    return 0;
+}
 
 ```
 
