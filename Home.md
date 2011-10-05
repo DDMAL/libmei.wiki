@@ -11,3 +11,15 @@ TABLE OF CONTENTS
 <a name="wiki-description"></a>
 Description
 -------------
+
+<a name="wiki-compiling"></a>
+Compiling
+-------------
+
+<a name="wiki-using"></a>
+Using
+-------------
+
+<a name="wiki-advanced"></a>
+Advanced Usage
+-------------
