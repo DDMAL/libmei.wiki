@@ -121,5 +121,10 @@ The XML output should look something like this:
 </mei>
 ```
 
+# Alternate method for creating MeiElement objects
+
+libmei has a factory method for creating MeiElement objects directly from a string name. This factory method will raise an exception ("ElementNotRegisteredException") if you attempt to create an element that does not have a valid MeiElement name.
+
+Here are a couple abbreviated examples of how it might be used:
 
 
