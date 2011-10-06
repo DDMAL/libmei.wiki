@@ -1,4 +1,4 @@
-Compiling libmei should be fairly straightforward if you are on Mac OS X or Linux.
+Compiling libmei should be fairly straightforward.
 
 ## Mac
 
@@ -20,3 +20,7 @@ Linux users can compile with CMake:
 You can run tests by calling the ```test``` target:
 
     $ make test
+
+## Windows
+
+Not yet. Please help us!
