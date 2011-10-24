@@ -4,6 +4,8 @@ Compiling libmei should be fairly straightforward.
 
 On a Mac, open the attached libmei.xcodeproj file in XCode 4+. You will notice that there are a number of build targets. Select the MEI target to build the libmei Framework. You may also select the mei_test target to build and run the tests.
 
+You will need the Google Test Framework to run the tests. You can get it at [their Google Code project](http://code.google.com/p/googletest/) or if you have Homebrew installed you can run `brew install gtest`.
+
 ## Linux
 
 Dependencies:
