@@ -121,13 +121,6 @@ The XML output should look something like this:
 </mei>
 ```
 
-# Alternate method for creating MeiElement objects
-
-libmei has a factory method for creating MeiElement objects directly from a string name. This factory method will raise an exception ("ElementNotRegisteredException") if you attempt to create an element that does not have a valid MeiElement name.
-
-Here are a couple abbreviated examples of how it might be used:
-
-
 # Traversing MEI structures
 
 To assist in parsing out musical structures from MEI, libmei provides means of traversing through the structure. This assists in finding context (e.g., what measure or voice a note is on), or dealing with element ranges (finding all objects between a startid and endid).
