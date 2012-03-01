@@ -1,5 +1,3 @@
-[[Musical Methods]]
-
 TABLE OF CONTENTS
 ----------------
 
@@ -33,3 +31,5 @@ Describe how to use the library.
 Generating library from ODD file
 Generating customizations
 Etc.
+
+[[Musical Methods]]
