@@ -121,14 +121,4 @@ The XML output should look something like this:
 </mei>
 ```
 
-# Traversing MEI structures
-
-To assist in parsing out musical structures from MEI, libmei provides means of traversing through the structure. This assists in finding context (e.g., what measure or voice a note is on), or dealing with element ranges (finding all objects between a startid and endid).
-
-Here are a couple examples to illustrate this:
-
-# Further reading
-
-These examples deal with the core functionality of libmei. For more reading about the more advanced, but still experimental element system, see our section on [[Advanced usage]].
-
 
