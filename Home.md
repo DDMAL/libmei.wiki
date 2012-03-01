@@ -4,6 +4,7 @@ TABLE OF CONTENTS
 * [Description](#description)
 * [[Compiling and Installing]]
   * [[Installing the Python Bindings]]
+* [[Understanding LibMEI]]
 * Code Examples
   * [[Code Examples (C++)]]
   * [[Code Examples (Python)]]
