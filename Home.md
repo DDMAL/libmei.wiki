@@ -2,7 +2,7 @@ TABLE OF CONTENTS
 ----------------
 
 * [Description](#description)
-* [[Compiling]]
+* [[Compiling and Installing]]
   * [[Installing the Python Bindings]]
 * Code Examples
   * [[Code Examples (C++)]]
