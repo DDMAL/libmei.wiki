@@ -1,0 +1,30 @@
+Some code examples to illustrate how to use the Libmei Python bindings:
+
+## Reading in an MEI XML file
+
+```python
+from pymei import XmlImport
+
+doc = XmlImport.documentFromFile("beethoven.mei")
+```
+
+## Writing out an XML file
+
+```
+from pymei import MeiDocument, MeiElement, XmlExport
+
+# create a very basic document structure
+doc = MeiDocument()
+root = MeiElement("mei")
+root.id = "myid"
+doc.root = root
+
+note = MeiElement("note")
+note.id = "noteid"
+note.value = "value"
+note.tail = "tail"
+root.addChild(note)
+
+# This will return True if it was successful
+status = XmlExport.meiDocumentToFile('testdoc.mei')
+
