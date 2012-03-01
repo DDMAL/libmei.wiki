@@ -22,3 +22,16 @@ mei::Note::Note() :
 {
 }
 ```
+
+And the corresponding header declaration (also truncated):
+
+```
+class MEI_EXPORT Note : public MeiElement {
+    public:
+        Note();
+        Note(const Note& other);
+        virtual ~Note();
+        ....other methods and mixins....
+        PitchMixIn    m_Pitch;
+        ....other methods and mixins....
+};
