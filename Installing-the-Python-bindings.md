@@ -1,6 +1,6 @@
 Libmei ships with Python bindings, allowing you to use Python to manipulate MEI files. We are using the `boost.python` library, so you will need to have this installed. This is available in most package managers for Linux and Mac.
 
-Change into the `python` directory:
+Change into the `python` directory in the Libmei source:
 
 `$> cd $LIBMEI/python`
 
