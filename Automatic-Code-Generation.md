@@ -102,3 +102,20 @@ MeiElement* mei::Note::getSystem() {
 
 /* </note> */
 ```
+
+To include the generated code, simply give the path to the `includes` directory to the `parseschema2.py` script, e.g.,
+
+`$> python parseschema2.py -m compiled_odd.xml -o src -i includes/cpp -l cpp`
+
+Now when you re-generate the MEI schema the extra methods you have written to support working with certain MEI elements will not be clobbered.
+
+### Python Includes
+
+Python includes function in much the same way as the C++ includes. You will need an include file named after the module, e.g., `shared.py.inc`, and then each method in the file marked in the same way:
+
+```python
+# <note>
+    def foo(self):
+        print "bar"
+# </note>
+```
