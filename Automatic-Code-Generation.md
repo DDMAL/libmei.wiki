@@ -10,8 +10,24 @@ Also included in this customization process is the ability to define new element
 
 # Generating a custom libmei library
 
-Libmei ships with experimental support for this source and customization process. The parseschema2.py script in the tools/ directory allows developers to supply an MEI source and customization file and the script will generate custom C++ code that defines explicit classes for each element in MEI, and getters and setters for every attribute defined on them.
+The parseschema2.py script in the tools/ directory allows developers to supply an MEI customization and the script will generate custom C++ code that defines explicit classes for each element in MEI, and getters and setters for every attribute defined on them. Libmei ships with the most recent versions of the MEI modules in the `src/modules` directory.
 
+The easiest way to generate a new library is by using a pre-compiled ODD file. You can either install the roma2 script from the TEI project ([Instructions](http://www.wwp.brown.edu/outreach/seminars/_current/handouts/roma_CLI_MacOS_X.html)) or you can use the [MEI Customization web service](http://ruby.upb.de:8090/). Either of these will generate a "Compiled ODD" file.
 
+To generate new C++ modules, run the `parseschema2.py` script with the compiled ODD, e.g.,:
 
-# Adding new languages
+`$> python parseschema2.py -m compiled_odd.xml -o src -l cpp`
+
+Where `-m` is the path to the compiled ODD, `-o` is the output directory for the modules, and `-l` is the language you wish to output. This will generate the `.cpp` and `.h` files for the elements in each of the MEI modules.
+
+## The Includes process
+
+While getters and setters on the attributes of all the elements expose quite a bit of functionality, there are other functions that are specific to some elements that it would be nice to support, like `getMembers()` on a `<tie>` element. However, since all the code is auto-generated from the MEI spec, we need a way to "include" extra methods that doesn't get clobbered when we re-generate the library.
+
+When we auto-generate the MEI module code, we place special comments on each element that look like this:
+
+**C++**
+` /* include <elementname> */ `
+
+**Python**
+` # <elementname> `
