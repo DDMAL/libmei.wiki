@@ -2,9 +2,10 @@ TABLE OF CONTENTS
 ----------------
 
 * [Description](#description)
-* [Compiling](#compiling)
-* [Using](#using)
-* [Advanced Usage](#advanced)
+* [[Compiling]]
+** [[Using the Python Bindings]]
+* [[Using]]
+* [[Advanced Usage]]
 
 <a name="wiki-description"></a>
 ## Description
