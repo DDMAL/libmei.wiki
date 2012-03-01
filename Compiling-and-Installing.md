@@ -6,6 +6,8 @@ On a Mac, open the attached libmei.xcodeproj file in XCode 4+. You will notice t
 
 You will need the Google Test Framework to run the tests. You can get it at [their Google Code project](http://code.google.com/p/googletest/) or if you have Homebrew installed you can run `brew install gtest`.
 
+After compiling you should put the resulting `mei.framework` folder in your `/Library/Frameworks` folder so that it can be found by other software.
+
 ## Linux
 
 Dependencies:
@@ -17,7 +19,7 @@ Linux users can compile with CMake:
 
     $ mkdir build; cd build
     $ cmake ..
-    $ make
+    $ make && make install
 
 You can run tests by calling the ```test``` target:
 
