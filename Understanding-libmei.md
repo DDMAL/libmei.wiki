@@ -16,9 +16,9 @@ This is made available as a "Public Member" of the `mei::Note` class. Each mixin
 ```
 mei::Note::Note() :
     MeiElement("note"),
-    ....other mixins....
+    /* other mixins */
     m_Pitch(this),
-    ....other mixins....
+    /* other mixins */
 {
 }
 ```
@@ -31,8 +31,8 @@ class MEI_EXPORT Note : public MeiElement {
         Note();
         Note(const Note& other);
         virtual ~Note();
-        ....other methods and mixins....
+        /* other methods and mixins */
         PitchMixIn    m_Pitch;
-        ....other methods and mixins....
+        /* other methods and mixins */
 };
 ```
