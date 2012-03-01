@@ -39,7 +39,7 @@ class MEI_EXPORT Note : public MeiElement {
 
 This then makes the members of the PitchMixIn available to the `mei::Note` class via an instance of it. This makes the following possible:
 
-```
+```c
 Note* n = new Note();
 n->m_Pitch.setPname("c");
 MeiAttribute* a = n->m_Pitch.getPname();
