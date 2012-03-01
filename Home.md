@@ -3,7 +3,7 @@ TABLE OF CONTENTS
 
 * [Description](#description)
 * [[Compiling]]
-** [[Using the Python Bindings]]
+* * [[Using the Python Bindings]]
 * [[Using]]
 * [[Advanced Usage]]
 
