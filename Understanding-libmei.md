@@ -1,3 +1,4 @@
+
 # Mixins
 
 The ODD meta-schema language makes use of some grouping mechanisms to allow elements with similar functions to inherit similar attributes. For example, both the `note` and `rest` elements would need identical attributes for dealing with rhythmic values, while only `note` would need attributes for dealing with pitch values.
