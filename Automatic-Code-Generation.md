@@ -42,7 +42,7 @@ Each include needs files for both the `.h` and `.cpp` files. For example, if we 
 
 At the top of this file are any extra included modules that are required to run the code. This is specified in a block delineated with the comment `/* #include_block */`, e.g., 
 
-```
+```c++
 /* #include_block */
 #include "meielement.h"
 #include "meidocument.h"
