@@ -4,7 +4,7 @@ TABLE OF CONTENTS
 * [Description](#description)
 * [[Compiling]]
   * [[Using the Python Bindings]]
-* [[Using]]
+* [[Code Examples]]
 * [[Advanced Usage]]
 
 <a name="wiki-description"></a>
