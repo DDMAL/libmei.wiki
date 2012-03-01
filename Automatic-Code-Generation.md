@@ -40,7 +40,7 @@ These serve as markers for the `parseschema2.py` script for inserting extra meth
 
 Each include needs files for both the `.h` and `.cpp` files. For example, if we wanted to add additional methods to the `<note>` element, this is contained in the `shared` module. So, we will name our file `shared.h.inc` and `shared.cpp.inc`.
 
-At the top of this file are any extra included modules that are required to run the code. This is specified in a block delineated with the comment `/* #include_block */`, e.g., 
+At the top of this file are any extra C++ modules that are required to run the code. This will be placed in the header section of the generated code. This is specified in a block delineated with the comment `/* #include_block */`, e.g., 
 
 ```c
 /* #include_block */
@@ -58,4 +58,47 @@ using std::find;
 using mei::MeiElement;
 using mei::MeiDocument;
 /* #include_block */
+```
+
+Then, for each element you wish to add extra methods to, you simply mark out the blocks with the tag name in a comment, like this:
+
+**shared.cpp**
+
+```c
+/* <note> */
+string mei::Note::getLayerIdent() {
+    return this->getAncestor("layer")->getAttribute("n")->getValue();
+}
+
+MeiElement* mei::Note::getLayer() {
+    return this->getAncestor("layer");
+}
+
+string mei::Note::getStaffIdent() {
+    return this->getAncestor("staff")->getAttribute("n")->getValue();
+}
+
+MeiElement* mei::Note::getStaff() {
+    return this->getAncestor("staff");
+}
+
+MeiElement* mei::Note::getSystem() {
+    return this->lookBack("sb");
+}
+/* </note> */
+```
+
+**shared.h**
+
+```c
+/* <note> */
+        std::string getLayerIdent();
+        MeiElement* getLayer();
+
+        std::string getStaffIdent();
+        MeiElement* getStaff();
+
+        MeiElement* getSystem();
+
+/* </note> */
 ```
