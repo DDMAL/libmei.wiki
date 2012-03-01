@@ -119,3 +119,5 @@ Python includes function in much the same way as the C++ includes. You will need
         print "bar"
 # </note>
 ```
+
+This will add the `foo()` method to the `note_()` class definition in `shared.py`.
