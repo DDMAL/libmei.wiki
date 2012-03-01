@@ -2,7 +2,7 @@ Libmei ships with Python bindings, allowing you to use Python to manipulate MEI 
 
 Change into the `python` directory in the Libmei source:
 
-`$> cd $LIBMEI/python`
+`$libmei> cd python`
 
 Run the Setup script:
 
