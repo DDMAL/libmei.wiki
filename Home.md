@@ -3,8 +3,10 @@ TABLE OF CONTENTS
 
 * [Description](#description)
 * [[Compiling]]
-  * [[Using the Python Bindings]]
-* [[Code Examples]]
+  * [[Installing the Python Bindings]]
+* Code Examples
+  * [[Code Examples (C++)]]
+  * [[Code Examples (Python)]]
 * [[Advanced Usage]]
 
 <a name="wiki-description"></a>
