@@ -15,3 +15,13 @@ If all goes well you can then install it. Some users may require `sudo`:
 To run the unit tests:
 
 `$libmei/python> python setup.py test`
+
+## Troubleshooting
+
+**Headers not found**
+
+If you are on OS X, you will need to move the `mei.framework` to a location where the Python bindings can find it. The easiest is at `/Library/Frameworks`. If you are in XCode 4+, you can find the products of your build by going to the Organizer (top-right corner), selecting your project, and clicking the arrow next to "Derived Data." Your compiled framework will be a folder in the Build directory, depending on what you built it for (Debug or Release).
+
+**Version Mismatch**
+
+The most common cause of this bug is that Boost.Python is compiled against a different version of Python than libmei. This is especially common if you've installed them via the Homebrew package manager, thanks to an insidious [little bug](https://github.com/mxcl/homebrew/issues/10393). The easiest way to fix this is to make sure you have Python compiled as a Framework (`brew install python --enable-framework`). Otherwise, see the linked bug report for more details on how to fix it.
