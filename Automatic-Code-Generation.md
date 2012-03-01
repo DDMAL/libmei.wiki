@@ -27,7 +27,35 @@ While getters and setters on the attributes of all the elements expose quite a b
 When we auto-generate the MEI module code, we place special comments on each element that look like this:
 
 **C++**
+
 ` /* include <elementname> */ `
 
 **Python**
+
 ` # <elementname> `
+
+These serve as markers for the `parseschema2.py` script for inserting extra methods on each member class. In the `tools/includes` directory you will find a directory for each language that we support (currently C++ and Python). In there are files that are named after the modules where the elements are found. We'll start with looking at the C++ module support.
+
+### C++ Includes
+
+Each include needs files for both the `.h` and `.cpp` files. For example, if we wanted to add additional methods to the `<note>` element, this is contained in the `shared` module. So, we will name our file `shared.h.inc` and `shared.cpp.inc`.
+
+At the top of this file are any extra included modules that are required to run the code. This is specified in a block delineated with the comment `/* #include_block */`, e.g., 
+
+```
+/* #include_block */
+#include "meielement.h"
+#include "meidocument.h"
+#include <vector>
+#include <algorithm>
+#include <iostream>
+
+using std::cout;
+using std::endl;
+
+using std::vector;
+using std::find;
+using mei::MeiElement;
+using mei::MeiDocument;
+/* #include_block */
+```
