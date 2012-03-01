@@ -1,5 +1,4 @@
-
-# Mixins
+## Mixins
 
 The ODD meta-schema language makes use of some grouping mechanisms to allow elements with similar functions to inherit similar attributes. For example, both the `note` and `rest` elements would need identical attributes for dealing with rhythmic values, while only `note` would need attributes for dealing with pitch values.
 
@@ -51,7 +50,7 @@ n->m_Pitch.removePname(); // deletes the pname attribute
 n->m_Pitch.hasPname(); //returns 'false'
 ```
 
-# Member methods
+## Member methods
 
 While many methods are defined in mixins, a few are defined on the elements themselves. If attributes do not need to be shared across elements, it makes more sense to store them directly in the element definition. This means that some methods do not use the mixin pattern shown above.
 
