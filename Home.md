@@ -7,7 +7,7 @@ TABLE OF CONTENTS
 * Code Examples
   * [[Code Examples (C++)]]
   * [[Code Examples (Python)]]
-* [[Advanced Usage]]
+* [[Automatic Code Generation]]
 
 <a name="wiki-description"></a>
 ## Description
