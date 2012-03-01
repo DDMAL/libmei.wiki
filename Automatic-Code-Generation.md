@@ -120,4 +120,11 @@ Python includes function in much the same way as the C++ includes. You will need
 # </note>
 ```
 
-This will add the `foo()` method to the `note_()` class definition in `shared.py`.
+This will add the `foo()` method to the `note_()` class definition in `shared.py`. Extra include modules are supported in exactly the same way as C++:
+
+```python
+# include_block
+import os
+import sys
+# include_block
+```
