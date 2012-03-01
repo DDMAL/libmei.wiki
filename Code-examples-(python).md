@@ -10,7 +10,7 @@ doc = XmlImport.documentFromFile("beethoven.mei")
 
 ## Writing out an XML file
 
-```
+```python
 from pymei import MeiDocument, MeiElement, XmlExport
 
 # create a very basic document structure
@@ -27,4 +27,7 @@ root.addChild(note)
 
 # This will return True if it was successful
 status = XmlExport.meiDocumentToFile('testdoc.mei')
+```
+
+You can also look at the Python unit tests code for more examples.
 
