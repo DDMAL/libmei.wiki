@@ -35,3 +35,4 @@ class MEI_EXPORT Note : public MeiElement {
         PitchMixIn    m_Pitch;
         ....other methods and mixins....
 };
+```
