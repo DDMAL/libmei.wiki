@@ -18,21 +18,4 @@ libmei is designed to be "expression-agnostic," which means that, while XML is t
 
 The first release focuses primarily on the core MEI functionality. There is another, experimental layer that functions on top of this core that provides handy features like data type checking, "musical" convenience functions (like getting all notes in a tie) and other handy things. These features are still under heavy development, though, and should only be used if you know what you're doing.
 
-<a name="wiki-compiling"></a>
-##[[Compiling]]
-
-libmei has been tested to compile on Mac OS X 10.6+ and Ubuntu Linux 10.04+. Windows testing is needed!
-
-<a name="wiki-using"></a>
-## [[Using]]
-
-Describe how to use the library.
-
-<a name="wiki-advanced"></a>
-## [[Advanced Usage]]
-
-Generating library from ODD file
-Generating customizations
-Etc.
-
 [[Musical Methods]]
