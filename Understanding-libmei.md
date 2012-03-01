@@ -13,7 +13,7 @@ void 	removePname ()
 
 This is made available as a "Public Member" of the `mei::Note` class. Each mixin class is instantiated when the MeiElement class is instantiated. For this example, our `mei::Note` class has the following constructor (truncated for clarity):
 
-```
+```c
 mei::Note::Note() :
     MeiElement("note"),
     /* other mixins */
@@ -25,7 +25,7 @@ mei::Note::Note() :
 
 And the corresponding header declaration (also truncated):
 
-```
+```c
 class MEI_EXPORT Note : public MeiElement {
     public:
         Note();
