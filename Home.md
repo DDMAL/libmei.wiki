@@ -5,10 +5,10 @@ TABLE OF CONTENTS
 * [[Compiling and Installing]]
   * [[Installing the Python Bindings]]
 * [[Understanding LibMEI]]
+  * [[Automatic Code Generation]]
 * Code Examples
   * [[Code Examples (C++)]]
   * [[Code Examples (Python)]]
-* [[Automatic Code Generation]]
 
 <a name="wiki-description"></a>
 ## Description
