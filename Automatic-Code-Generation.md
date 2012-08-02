@@ -12,7 +12,7 @@ Also included in this customization process is the ability to define new element
 
 The parseschema2.py script in the tools/ directory allows developers to supply an MEI customization and the script will generate custom C++ code that defines explicit classes for each element in MEI, and getters and setters for every attribute defined on them. Libmei ships with the most recent versions of the MEI modules in the `src/modules` directory.
 
-The easiest way to generate a new library is by using a pre-compiled ODD file. You can either install the roma2 script from the TEI project ([Instructions](http://www.wwp.brown.edu/outreach/seminars/_current/handouts/roma_CLI_MacOS_X.html)) or you can use the [MEI Customization web service](http://ruby.upb.de:8090/). Either of these will generate a "Compiled ODD" file.
+The easiest way to generate a new library is by using a pre-compiled ODD file. You can either install the roma2 script from the TEI project ([Instructions](http://www.wwp.brown.edu/outreach/seminars/_current/handouts/roma_CLI_MacOS_X.html)) or you can use the [MEI Customization web service](http://custom.music-encoding.org/). Either of these will generate a "Compiled ODD" file.
 
 To generate new C++ modules, run the `parseschema2.py` script with the compiled ODD, e.g.,:
 
