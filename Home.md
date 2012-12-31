@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.org/DDMAL/libmei.png?branch=master)](https://travis-ci.org/DDMAL/libmei)
+
 TABLE OF CONTENTS
 ----------------
 
