@@ -1,4 +1,6 @@
-Libmei ships with Python bindings, allowing you to use Python to manipulate MEI files. We are using the `boost.python` library, so you will need to have this installed. This is available in most package managers for Linux and Mac.
+Libmei ships with Python bindings, allowing you to use Python to manipulate MEI files. 
+
+We use the `boost.python` library, and recommend installing it using the homebrew package manager on the OS X operating system. To install `boost.python`, first install [homebrew](http://mxcl.github.com/homebrew/) following the installation instructions on the homebrew website. Then, we recommend installing Python as a framework with the command `brew install python --framework --universal`. Then install the `boost.python` library with the command `brew install boost`.
 
 Change into the `python` directory in the Libmei source:
 
