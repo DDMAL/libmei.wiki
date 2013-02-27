@@ -128,3 +128,15 @@ import os
 import sys
 # include_block
 ```
+
+## Using your modules
+
+After generating your new modules, you'll have to (re)install libmei before being able to use them.
+
+**C++**
+
+Move the generated `.cpp` and `.h` files into the `scr/modules` folder and build according to the [instructions](Compiling-and-Installing).
+
+**Python**
+
+This should be done after installing libmei with the C++ version of your new modules. Move the generated `.py` files into `python/pymei/Modules`. Rebuild and reinstall.
