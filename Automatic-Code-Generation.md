@@ -16,9 +16,9 @@ The easiest way to generate a new library is by using a pre-compiled ODD file. Y
 
 To generate new C++ modules, run the `parseschema2.py` script with the compiled ODD, e.g.,:
 
-`$> python parseschema2.py -m compiled_odd.xml -o src -l cpp`
+`$> python parseschema2.py -o src -l cpp compiled_odd.xml`
 
-Where `-m` is the path to the compiled ODD, `-o` is the output directory for the modules, and `-l` is the language you wish to output. This will generate the `.cpp` and `.h` files for the elements in each of the MEI modules.
+Where `-o` is the output directory for the modules, `-l` is the language you wish to output, and `compiled_odd.xml` is the path to the compiled ODD file. This will generate the `.cpp` and `.h` files for the elements in each of the MEI modules.
 
 ## The Includes process
 
