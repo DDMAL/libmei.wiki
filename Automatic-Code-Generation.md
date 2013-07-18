@@ -135,7 +135,7 @@ After generating your new modules, you'll have to (re)install libmei before bein
 
 **C++**
 
-Move the generated `.cpp` and `.h` files into the `scr/modules` folder and build according to the [instructions](Compiling-and-Installing).
+Move the generated `.cpp` and `.h` files into the `src/modules` folder and build according to the [instructions](Compiling-and-Installing).
 
 **Python**
 
