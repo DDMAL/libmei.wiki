@@ -26,7 +26,7 @@ note.tail = "tail"
 root.addChild(note)
 
 # This will return True if it was successful
-status = XmlExport.meiDocumentToFile('testdoc.mei')
+status = XmlExport.meiDocumentToFile(doc, 'testdoc.mei')
 ```
 
 You can also look at the Python unit tests code for more examples.
