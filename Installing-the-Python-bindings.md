@@ -27,3 +27,7 @@ If you are on OS X, you will need to move the `mei.framework` to a location wher
 **Version Mismatch**
 
 The most common cause of this bug is that Boost.Python is compiled against a different version of Python than libmei. This is especially common if you've installed them via the Homebrew package manager, thanks to an insidious [little bug](https://github.com/mxcl/homebrew/issues/10393). The easiest way to fix this is to make sure you have Python compiled as a Framework (`brew install python --enable-framework`). Otherwise, see the linked bug report for more details on how to fix it.
+
+**"ImportError: No module named _libmei"**
+
+This error usually happens when you have are importing pymei while still in the libmei/python directory. Try changing to a different directory and reimporting pymei.
