@@ -30,4 +30,4 @@ The most common cause of this bug is that Boost.Python is compiled against a dif
 
 **"ImportError: No module named _libmei"**
 
-This error usually happens when you have are importing pymei while still in the libmei/python directory. Try changing to a different directory and reimporting pymei.
+This error usually happens when you are importing pymei while still in the libmei/python directory. Try changing to a different directory and reimporting pymei.
