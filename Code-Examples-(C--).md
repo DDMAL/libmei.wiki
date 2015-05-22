@@ -31,7 +31,7 @@ n->addAttribute(att);
 m1->addChild(n);
 
 //This will return True if it was successful
-int status = mei::documentToFile(doc, "outputfile.mei")
+bool status = mei::documentToFile(doc, "outputfile.mei")
 ```
 
 You can also look at the C++ unit tests code for more examples.
