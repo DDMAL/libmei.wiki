@@ -3,15 +3,17 @@ Some code examples to illustrate how to use the Libmei Python bindings:
 ## Reading in an MEI XML file
 
 ```python
-from pymei import XmlImport
+import pymei
 
-doc = XmlImport.documentFromFile("beethoven.mei")
+# An optional boolean second argument to documentFromFile controls
+# validation strictness. The default is True.
+doc = pymei.documentFromFile("beethoven.mei").getMeiDocument()
 ```
 
 ## Writing out an XML file
 
 ```python
-from pymei import MeiDocument, MeiElement, XmlExport
+from pymei import MeiDocument, MeiElement, documentToFile
 
 # create a very basic document structure
 doc = MeiDocument()
@@ -26,7 +28,7 @@ note.tail = "tail"
 root.addChild(note)
 
 # This will return True if it was successful
-status = XmlExport.meiDocumentToFile(doc, 'testdoc.mei')
+status = documentToFile(doc, 'testdoc.mei')
 ```
 
 You can also look at the Python unit tests code for more examples.
