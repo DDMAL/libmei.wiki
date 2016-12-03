@@ -18,11 +18,35 @@ To run the unit tests:
 
 `$libmei/python> python setup.py test`
 
+The steps above works out for Python 2. For Python 3, when you install [homebrew](http://mxcl.github.com/homebrew/), use `brew install python3 --framework --universal` to install Python 3 as a framework. Then install the boost.python library with the command `brew install boost-python --c++11 --with-python3 --without-python`. Afterwards, using python3 instead of python:
+`$libmei/python> python3 setup.py build`
+`$libmei/python> [sudo] python3 setup.py install`
+`$libmei/python> python3 setup.py test`
+
+**!!!IMPORTANT!!!**
+
+When compilation fails, always remember to clean out any .so files from the Python directory before building, and also delete the build and test directories before you try again.
+
 ## Troubleshooting
+
+
 
 **Headers not found**
 
 If you are on OS X, you will need to move the `mei.framework` to a location where the Python bindings can find it. The easiest is at `/Library/Frameworks`. If you are in XCode 4+, you can find the products of your build by going to the Organizer (top-right corner), selecting your project, and clicking the arrow next to "Derived Data." Your compiled framework will be a folder in the Build directory, depending on what you built it for (Debug or Release).
+
+**'mei/meielement.h' file not found**
+
+In this case, you need to tell the system where the framework is by using `export CFLAGS="-F /Library/Frameworks"`
+
+**Library not found for -lboost_python-mt**
+
+You should use `export CFLAGS="-F /Library/Frameworks -I /usr/local/include -L /usr/local/lib"` to tell the system where `lboost_python-mt` is by using `-L`.
+
+**'boost/python.hpp' file not found**
+
+If this error happens, make sure you are using the Python interpreter installed by `brew install python --framework --universal` or `brew install python3 --framework --universal`. You can use `which python` or `which python3` to understand which interpreter you are actually using.
+
 
 **Version Mismatch**
 
