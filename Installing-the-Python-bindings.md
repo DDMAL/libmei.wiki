@@ -18,14 +18,17 @@ To run the unit tests:
 
 `$libmei/python> python setup.py test`
 
-The steps above works out for Python 2. For Python 3, when you install [homebrew](http://mxcl.github.com/homebrew/), use `brew install python3 --framework --universal` to install Python 3 as a framework. Then install the boost.python library with the command `brew install boost-python --c++11 --with-python3 --without-python`. Afterwards, using python3 instead of python:
+The steps above work out for Python 2. For Python 3, when you install [homebrew](http://mxcl.github.com/homebrew/), use `brew install python3 --framework --universal` to install Python 3 as a framework. Then install the boost.python library with the command `brew install boost-python --c++11 --with-python3 --without-python`. Afterwards, using `python3` instead of `python`:
+
 `$libmei/python> python3 setup.py build`
+
 `$libmei/python> [sudo] python3 setup.py install`
+
 `$libmei/python> python3 setup.py test`
 
 **!!!IMPORTANT!!!**
 
-When compilation fails, always remember to clean out any .so files from the Python directory before building, and also delete the build and test directories before you try again.
+When compilation fails, always remember to clean out any .so files from the Python directory, and also delete the build and test directories before you try again.
 
 ## Troubleshooting
 
@@ -45,7 +48,7 @@ You should use `export CFLAGS="-F /Library/Frameworks -I /usr/local/include -L /
 
 **'boost/python.hpp' file not found**
 
-If this error happens, make sure you are using the Python interpreter installed by `brew install python --framework --universal` or `brew install python3 --framework --universal`. You can use `which python` or `which python3` to understand which interpreter you are actually using.
+If this error happens, make sure you are using the Python interpreter installed by `brew install python --framework --universal` or `brew install python3 --framework --universal`. You can use `which python` or `which python3` to know which interpreter you are actually using.
 
 
 **Version Mismatch**
