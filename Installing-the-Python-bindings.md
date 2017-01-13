@@ -51,6 +51,7 @@ You should use `export CFLAGS="-F /Library/Frameworks -I /usr/local/include -L /
 If this error happens, make sure you are using the Python interpreter installed by `brew install python --framework --universal` or `brew install python3 --framework --universal`. You can use `which python` or `which python3` to know which interpreter you are actually using.
 
 **No module named '_libmei'**
+
 If this happens when you ```import pymei``` in your script after the installation, use ```pip install <path>``` to locate pymei. ```<path>``` is where you install pymei successfully (```.../libmei/python```).
 
 **Version Mismatch**
