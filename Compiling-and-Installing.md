@@ -12,7 +12,7 @@ You may also select the `mei_test` target to build and run the tests. In order t
 
 Dependencies:
 
-* libuuid
+* `uuid-dev`
 * libxml
 
 Linux users can compile with CMake:
