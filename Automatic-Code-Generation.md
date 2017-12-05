@@ -105,7 +105,7 @@ MeiElement* mei::Note::getSystem() {
 
 To include the generated code, simply give the path to the `includes` directory to the `parseschema2.py` script, e.g.,
 
-`$> python parseschema2.py -m compiled_odd.xml -o src -i includes/cpp -l cpp`
+`$> python parseschema2.py compiled_odd.xml -o src -i includes/cpp -l cpp`
 
 Now when you re-generate the MEI schema the extra methods you have written to support working with certain MEI elements will not be clobbered.
 
