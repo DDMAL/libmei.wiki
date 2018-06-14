@@ -8,6 +8,28 @@ After compiling, you should copy the product to the system-wide Frameworks folde
 
 You may also select the `mei_test` target to build and run the tests. In order to run the tests, you will need to download the [Google Test Framework (gtest)](https://github.com/google/googletest).
 
+You can also compile and install using the same method as in linux if you have `ossp-uuid` (which replaces `uuid-dev`) and gtest.
+
+You can install `ossp-uuid` with brew and gtest by cloning the repo.
+
+```sh
+git clone https://github.com/google/googletest
+cd googletest
+mkdir build
+cd build
+cmake ..
+make
+make install
+```
+
+If you are using cmake in macOS, you also need to add an extra argument to cmake
+
+```sh
+mkdir build; cd build
+cmake -DCMAKE_FIND_FRAMEWORK=LAST ..
+make && make install
+```
+
 ## Linux
 
 Dependencies:
