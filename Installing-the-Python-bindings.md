@@ -60,4 +60,4 @@ This error usually happens when you are importing pymei while still in the libme
 
 **"Missing boost_python-mt-py27"**
 
-This error sometimes occurs when using Ubuntu 14.04 or older. Until a permanent fix is in place, in setup.py Line 27 remove `"boost_python-mt-py{0}{1}".format(ver[0], ver[1])` from `libraries = ["boost_python-mt-py{0}{1}".format(ver[0], ver[1]), "mei", "boost_python-py{0}{1}".format(ver[0], ver[1])]` so you are left with `libraries = ["mei", "boost_python-py{0}{1}".format(ver[0], ver[1])]`
+This error sometimes occurs when using Ubuntu. Until a permanent fix is in place, in setup.py Line 27 remove `"boost_python-mt-py{0}{1}".format(ver[0], ver[1])` from `libraries = ["boost_python-mt-py{0}{1}".format(ver[0], ver[1]), "mei", "boost_python-py{0}{1}".format(ver[0], ver[1])]` so you are left with `libraries = ["mei", "boost_python-py{0}{1}".format(ver[0], ver[1])]`
